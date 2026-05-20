@@ -1,0 +1,30 @@
+img { 
+    width: 70%px 70px; 
+    display: block; 
+    margin: 0 auto; 
+} 
+    
+    p { text-align: center; font-size: 30px; } 
+    
+    .Products { 
+        display: flex; 
+        justify-content: center; 
+        gap: 50px; 
+        margin-top: 30px; 
+    } 
+    .product-item { 
+        background-color: white; 
+        padding: 20px; border-radius: 10px; 
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    } 
+    
+    .product-item button { 
+        background-color: purple; 
+        color: white; 
+        border: none; 
+        padding: 6px 12px; 
+        border-radius: 5px; 
+        cursor: pointer; 
+        transition: 0.3s; 
+    }
+
