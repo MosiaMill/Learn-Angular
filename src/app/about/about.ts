@@ -1,4 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { Data } from '../data';
+
 
 
 @Component({
@@ -7,4 +9,9 @@ import { Component } from '@angular/core';
   templateUrl: './about.html',
   styleUrl: './about.css',
 })
-export class About {}
+export class About {
+
+  skills = inject(Data);
+
+  skillslist = this.skills.SkillsList;
+}
